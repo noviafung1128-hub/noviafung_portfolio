@@ -1,0 +1,33 @@
+.portfolio-player {
+  position: fixed;
+  z-index: 30;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  width: min(14rem, calc(100vw - 2rem));
+  padding: .5rem .8rem .5rem .5rem;
+  box-sizing: border-box;
+  border: 1px solid #ee78a8;
+  border-radius: 999px;
+  background: #fffaf7;
+  color: #78243c;
+  box-shadow: 3px 4px 0 #ffd2e4;
+  font: 600 .8rem/1.25 "DM Sans", system-ui, sans-serif;
+}
+.portfolio-player button {
+  display: grid;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: #9f2d49;
+  color: white;
+  cursor: pointer;
+}
+.portfolio-player button:focus-visible { outline: 2px solid #9f2d49; outline-offset: 3px; }
+.portfolio-player div { display: grid; flex: 1; min-width: 0; gap: .2rem; }
+.portfolio-player input { width: 100%; margin: 0; accent-color: #9f2d49; }

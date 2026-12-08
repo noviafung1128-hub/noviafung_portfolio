@@ -1,0 +1,12 @@
+NOVIA'S WORLD — PORTFOLIO
+
+Open index.html in a web browser to view the portfolio.
+
+The page scrolls down through:
+1. Animated opening
+2. About Novia with Projects and Resume links
+3. Novia's World project gateway
+4. Horizontally sliding project cards
+
+The Resume button opens the resume page. The two project cards open
+The Lotus Remembers and Corn Hero Adventure case-study pages.

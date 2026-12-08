@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Novia Fung — interactive art, games, and thoughtful experiences.">
+  <title>Novia’s World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="custom.css">
+  <link rel="stylesheet" href="scroll-story.css">
+<link rel="stylesheet" href="music-player.css"><script src="music-player.js" defer></script></head>
+<body>
+<nav class="story-nav" aria-label="Portfolio navigation">
+  <a href="#opening">home</a><a href="#about">about</a><a href="#projects">projects</a><a href="resume.html">resume</a><a href="#contact">contact</a>
+</nav>
+<main class="story scroll-story">
+  <section class="scene opening scroll-scene" id="opening" aria-labelledby="opening-title">
+    <div class="opening-world reveal">
+      <img class="opening-portrait" src="assets/novia-beaver-portrait.png" alt="Pink line-art portrait of Novia hugging her beaver plush">
+      <div class="opening-card">
+        <h1 id="opening-title">Novia’s Room</h1>
+        <p class="opening-note">a little world of ideas, stories & heart</p>
+        <a class="scroll-cue" href="#about">— scroll to enter —</a>
+      </div>
+      <span class="bubble" aria-hidden="true"></span>
+      <span class="spark spark-one" aria-hidden="true">✦</span><span class="spark spark-two" aria-hidden="true">♡</span>
+    </div>
+  </section>
+
+  <section class="scene about-scene scroll-scene" id="about" aria-labelledby="about-title">
+    <div class="about-scroll-grid reveal">
+      <div class="portrait-menu compact-menu">
+        <div class="portrait-orbit">
+          <img class="sky-portrait" src="assets/novia-sky-portrait.jpg" alt="Novia smiling beneath a blue sky">
+          <svg class="text-orbit outer-text-orbit" viewBox="0 0 700 700" aria-label="Projects navigation. Hover or touch to pause.">
+            <defs><path id="projects-circle" d="M350 56 A244 294 0 0 1 350 644 A244 294 0 0 1 350 56 A244 294 0 0 1 350 644 A244 294 0 0 1 350 56"/></defs>
+            <a href="index.html#projects" aria-label="Novia’s projects"><text textLength="1640" lengthAdjust="spacing"><textPath href="#projects-circle">PROJECTS · NOVIA’S PROJECTS · PROJECTS · NOVIA’S PROJECTS · </textPath></text></a>
+          </svg>
+          <svg class="text-orbit inner-text-orbit" viewBox="0 0 700 700" aria-label="Resume navigation. Hover or touch to pause.">
+            <defs><path id="resume-circle" d="M350 92 A208 258 0 0 1 350 608 A208 258 0 0 1 350 92 A208 258 0 0 1 350 608 A208 258 0 0 1 350 92"/></defs>
+            <a href="resume.html" aria-label="Novia’s resume"><text textLength="1410" lengthAdjust="spacing"><textPath href="#resume-circle">RESUME · NOVIA’S RESUME · RESUME · NOVIA’S RESUME · </textPath></text></a>
+          </svg>
+        </div>
+      </div>
+      <div class="about-copy">
+        <p class="hand-label">nice to meet you!</p>
+        <h2 id="about-title">Hi, I’m Novia.</h2>
+        <p>I’m a third-year student in SFU’s School of Interactive Arts and Technology. I love interactive art, game design, and UX/UI design.</p>
+        <p>I work with traditional materials and digital tools to create experiences that feel gentle, encouraging, and playful.</p>
+        <p>I’m drawn to hands-on work and enjoy making things with physical materials. In my free time, I like dancing, designing, and drawing.</p>
+        <div class="pill-row"><span>interactive art</span><span>games</span><span>UX / UI</span></div>
+        <a class="pink-button inline-button" href="#heart">explore my world <span>↓</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene heart-scene scroll-scene" id="heart" aria-labelledby="heart-title">
+    <div class="world-gateway reveal">
+      <p class="hand-label">every project begins with a feeling</p>
+      <h2 id="heart-title">Explore my world</h2>
+      <p>Click the wordmark to discover what I’ve been making.</p>
+      <a class="world-wordmark" href="#projects" aria-label="Open Novia’s projects">
+        <img src="assets/novias-world-wordmark-transparent.png" alt="Novia’s World heart-shaped wordmark">
+      </a>
+    </div>
+    <div class="heart-doodles" aria-hidden="true"><span>✦</span><span>♡</span><span>✿</span><span>☆</span></div>
+  </section>
+
+  <section class="scene projects-scene scroll-scene" id="projects" aria-labelledby="projects-title">
+    <header class="projects-heading reveal"><p class="hand-label">three little worlds</p><h2 id="projects-title">My projects</h2><p>Slide the hanging cards left and right.</p></header>
+    <div class="clothesline-stage reveal">
+      <svg class="clothesline" viewBox="0 0 1600 180" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 70 C260 2 420 160 710 62 S1200 32 1620 76"/></svg>
+      <div class="project-rail">
+        <a class="hanging-card" href="lotus.html"><i class="clip"></i><div class="hanging-image"><img src="assets/lotus-cover.jpg" alt="The Lotus Remembers installation"></div><p>interactive installation</p><h3>The Lotus Remembers</h3><span>open project ↗</span></a>
+        <a class="hanging-card" href="corn-hero.html"><i class="clip"></i><div class="hanging-image"><img src="assets/corn-hero-cover.png" alt="Corn Hero Adventure game screen"></div><p>game design</p><h3>Corn Hero Adventure</h3><span>open project ↗</span></a>
+        <a class="hanging-card" href="do-you-hear-that.html"><i class="clip"></i><div class="hanging-image"><img src="assets/do-you-hear-that-cover.jpg" alt="A person standing beneath the St George Street sign"></div><p>short film · IAT344</p><h3>Do you hear that?</h3><span>open project ↗</span></a>
+      </div>
+      <div class="rail-controls"><button class="rail-prev" aria-label="Slide projects right">←</button><span>drag to explore</span><button class="rail-next" aria-label="Slide projects left">→</button></div>
+    </div>
+  </section>
+
+  <section class="scene contact-scene scroll-scene" id="contact" aria-labelledby="contact-title">
+    <div class="contact-intro reveal">
+      <p class="hand-label">let’s make something lovely</p>
+      <h2 id="contact-title">Let’s turn ideas<br>into experiences :)</h2>
+      <p>I’m open to internships, collaborations, and creative opportunities. Send me a message—I’d love to hear from you.</p>
+    </div>
+    <div class="contact-details reveal">
+      <a href="mailto:noviafung1128@gmail.com"><span>Email</span><strong>noviafung1128@gmail.com</strong><b>↗</b></a>
+      <a href="tel:+12369921128"><span>Phone</span><strong>(236) 992-1128</strong><b>↗</b></a>
+      <a href="https://www.instagram.com/nnoviaaa._/?__pwa=1" target="_blank" rel="noreferrer"><span>Instagram</span><strong>@nnoviaaa._</strong><b>↗</b></a>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
